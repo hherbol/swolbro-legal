@@ -21,7 +21,7 @@ You can turn on an optional button that sends a chat to Henry Carl Herbol to hel
 
 A report contains that whole chat, including anything you wrote about your health or injuries, the profile, workout, and program details the coach used to answer, and the App version. It is stored in the App's iCloud database, run by Apple, with an identifier for your iCloud account that does not show your name or email address. Other users cannot read it. Reports are used only to find and fix problems and to improve the App, and are not sold or used for advertising.
 
-To have a report deleted, email <theaicomputationalist@gmail.com> with the date and approximate time you sent it.
+You can delete every chat you have sent at any time via **Settings → Delete Sent Transcripts**, signed in to the same iCloud account you sent them from. This removes them from the App's iCloud database. It does not remove a copy we already saved while working on a problem.
 
 ## 6. No Analytics, Ads, or Tracking
 SwolBro does not include third-party advertising SDKs, behavioral analytics, or cross-app tracking.
@@ -30,7 +30,7 @@ SwolBro does not include third-party advertising SDKs, behavioral analytics, or 
 Optional Tips are processed exclusively by Apple through the App Store. Henry Carl Herbol never receives your payment card or billing details.
 
 ## 8. Deleting Your Data
-You can erase all workouts, programs, templates, profile settings, and chat data at any time via **Settings → Delete All Data**, or by uninstalling the App. This does not delete a chat you already sent us; see Section 5.
+You can erase all workouts, programs, templates, profile settings, and chat data at any time via **Settings → Delete All Data**, or by uninstalling the App. This does not delete a chat you already sent us; use **Settings → Delete Sent Transcripts** for that, before uninstalling.
 
 ## 9. Changes and Contact
 We may update this Privacy Policy from time to time at <https://hherbol.github.io/swolbro-legal/privacy>. Questions can be sent to <theaicomputationalist@gmail.com>.
